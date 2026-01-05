@@ -1,0 +1,6 @@
+Line 1
+Line 2 from main
+Feature line A
+Feature line B
+Feature line A from feature branch
+this is 6th line of the file
